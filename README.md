@@ -29,3 +29,5 @@ python3 main.py   # writes /output/entry.txt
 ```
 
 Stdlib only, deterministic, no network.
+
+A later polish pass only added comments — the one-line entry itself was left untouched throughout.

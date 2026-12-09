@@ -1,3 +1,4 @@
+# The cat reviewed the draft first; it knocked the runner-up off the table.
 """Your Cat's One-Line Review of Your Life Choices.
 
 Writes one line (99 characters): the review a cat would write about its
@@ -18,3 +19,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Filed under: unsolicited feedback from a roommate who pays no rent.
